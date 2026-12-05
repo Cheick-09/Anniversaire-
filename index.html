@@ -41,6 +41,8 @@ p{margin:0 0 1rem;max-width:60ch}
 .interdit .nom{text-decoration:line-through;text-decoration-thickness:1px;text-decoration-color:var(--gold)}
 .rond{position:relative;flex:none;width:2.4rem;height:2.4rem;border-radius:50%;opacity:.75;border:1px solid rgba(236,230,216,.35)}
 .rond.blanc{background:#f3f0e8}
+.rond.noir{background:#000}
+.sw.blanc{background:#f3f0e8;color:#000;border:2px solid var(--gold)}
 .rond.dore{background:linear-gradient(135deg,#d4b97e,#9a7a3c)}
 .rond::after{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;width:1px;background:var(--ice);transform:rotate(45deg)}
 .sous-titre{margin:1.5rem 0 0;font-weight:700;color:var(--ice)}
@@ -80,11 +82,11 @@ footer{text-align:center;padding:3rem 1.5rem 4rem;color:var(--gold-light)}
 
   <section id="dresscode">
     <h2>Dress code</h2>
-    <p>Tenue élégante entièrement en noir. Le dress code est obligatoire.</p>
-    <div class="swatches"><div class="sw k">Noir</div></div>
+    <p>Tenue élégante entièrement en blanc. Le dress code est obligatoire.</p>
+    <div class="swatches"><div class="sw blanc">Blanc</div></div>
     <p class="sous-titre">Couleurs interdites</p>
     <div class="interdits">
-      <div class="interdit"><span class="rond blanc"></span><span class="nom">Blanc</span></div>
+      <div class="interdit"><span class="rond noir"></span><span class="nom">Noir</span></div>
       <div class="interdit"><span class="rond dore"></span><span class="nom">Doré</span></div>
     </div>
     <p>Merci de le respecter pour que la soirée soit réussie.</p>
